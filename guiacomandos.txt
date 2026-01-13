@@ -14,3 +14,5 @@ git remote add origin URL_DO_REPOSITORIO = Adiciona o repositório remoto como o
 git push -u origin main ou git push -u origin nome_da_sua_branch = Envia o código para o GitHub
 	
 
+** agora estamos na branch bova
+git checkout -b nome_da_branch
